@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemple de carte d'image</title>
+</head>
+<body>
+
+  <h2>Carte d’image interactive Balise PRE</h2>
+<h2>Affichage normal :</h2>
+<p>
+ligne 1
+    ligne 2 (espacée)
+        ligne 3
+</p>
+
+<h2>Affichage avec &lt;pre&gt; :</h2>
+<pre>
+ligne 1
+    ligne 2 (espacée)
+        ligne 3
+</pre>
+
+
+<h2>Affichage adaptatif d’image PICTURE</h2>
+
+<picture>
+  <!-- Image affichée sur écrans larges -->
+  <source media="(min-width: 800px)" srcset="back.jpg" width= "1000" >
+
+  <!-- Image affichée sur écrans moyens -->
+  <source media="(min-width: 500px)" srcset="back.jpg" width= "600">
+
+  <!-- Image affichée sur petits écrans -->
+  <img src="back.jpg" alt="Paysage adaptatif" width= "100">
+</picture>
+
+
+<h2>Exemple de dessin sur CANVAS</h2>
+
+<canvas id="monCanvas" width="400" height="250" style="border:1px solid #000;"></canvas>
+
+<script>
+  // Récupération du canevas et de son contexte 2D
+  var canvas = document.getElementById("monCanvas");
+  var ctx = canvas.getContext("2d");
+
+  // Dessin d’un rectangle rouge
+  ctx.fillStyle = "red";
+  ctx.fillRect(20, 20, 150, 100);
+
+  // Dessin d’un contour bleu
+  ctx.strokeStyle = "blue";
+  ctx.strokeRect(200, 20, 150, 100);
+
+  // Écriture de texte
+  ctx.font = "20px Arial";
+  ctx.fillStyle = "green";
+  ctx.fillText("Hello Canvas!", 100, 170);
+
+  // Cercle jaune
+  ctx.beginPath();
+  ctx.arc(320, 180, 40, 0, 2 * Math.PI);
+  ctx.fillStyle = "yellow";
+  ctx.fill();
+  ctx.stroke();
+</script>
+
+
+
+<h2>Liste de définitions HTML</h2>
+
+<dl>
+  <dt>HTML</dt>
+  <dd>Langage de balisage utilisé pour structurer le contenu des pages web.</dd>
+
+  <dt>CSS</dt>
+  <dd>Feuilles de style utilisées pour décrire la présentation des documents HTML.</dd>
+
+  <dt>JavaScript</dt>
+  <dd>Langage de script permettant de rendre les pages web interactives.</dd>
+</dl>
+
+ <h2>Carte d’image interactive Balise MAP</h2>
+
+  <!-- Image associée à la carte -->
+  <img src="planete.jpg" alt="Planètes du système solaire" usemap="#planetes" width="500" >
+
+  <!-- Définition de la carte -->
+  <map name="planetes">
+    <!-- Zone rectangulaire pour le Terre -->
+    <area shape="rect" coords="350,100,400,120,380,160,330,140" href="https://fr.wikipedia.org/wiki/Terre " alt="Terre">
+
+    <!-- Zone circulaire pour la Comete-->
+    <area shape="circle" coords="0,0,100,100" href="https://fr.wikipedia.org/wiki/Com%C3%A8te" alt="Comete">
+
+    <!-- Zone polygonale pour la Lune -->
+    <area shape="poly" coords="250,150,40" href="https://fr.wikipedia.org/wiki/Lune" alt="Lune">
+  </map>
+
+
+<br>
+<embed src='Fiche_Balises_HTML.pdf' type='application/pdf'   width="1000" >
+<br>
+<br>
+<iframe src='https://www.polytecsousse.tn/'   width="1000" ></iframe>
+</body>
+</html>
+Exemples.html
+Affichage de Exemples.html
+fiche HTML
+rim zarrouk
+•
+Hier (Modification : 11:24)
+
+Fiche_Balises_HTML.pdf
+PDF
+
+Exemples.html
+HTML
+Commentaires ajoutés au cours
